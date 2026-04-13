@@ -1,11 +1,10 @@
 # Monte Carlo Simülasyonu ile π Sayısının Tahmini
 
 **Ders:** Benzetim Programları  
-**Öğrenci:** [Adınız Soyadınız]  
-**Öğrenci No:** [Numaranız]  
-**Tarih:** Nisan 2026  
+**Öğrenci:** MAHMUT ERCAN  
+**Öğrenci No:** 22430070018
+ 
 
----
 
 ## 1. Giriş
 
@@ -132,4 +131,3 @@ Bu basit örnek, Monte Carlo yönteminin temel çalışma prensibini somut ve an
 
 ---
 
-*Bu rapor, Benzetim Programları dersi kapsamında hazırlanmıştır.*
